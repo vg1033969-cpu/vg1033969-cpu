@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Vishal
 
-<!--
-**vg1033969-cpu/vg1033969-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student at K.R. Mangalam University, exploring Data Science and building practical developer skills.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Skills |
+|---|---|
+| Linux | Ubuntu, Linux commands, Bash |
+| Developer tools | Git, GitHub, VS Code |
+| APIs and data | REST APIs, curl, jq, JSON |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/vg1033969-cpu/DeveloperPortfolio) — Capstone project with Linux documentation, Bash scripts, and API data.
+
+## Current focus
+
+Building a foundation in Data Science.
